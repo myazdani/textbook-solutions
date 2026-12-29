@@ -12,7 +12,7 @@ Stephen Boyd and Lieven Vandenberghe. Browse [worked examples](convex-optimizati
 
 ## Running the checks
 
-Use Python 3.11 for information theory and Python 3.12 for convex optimization. Run each block from the repository root in a fresh shell. Each folder has its own Python project, tests, and generated files.
+Use Python 3.11 for information theory and Python 3.12 on Linux for the pinned convex optimization environment. Run each block from the repository root in a fresh shell. Each folder has its own Python project, tests, and generated files.
 
 ### Information theory
 
@@ -29,6 +29,7 @@ python scripts/build_index.py --check
 cd convex-optimization-solutions
 python3.12 -m venv .venv
 . .venv/bin/activate
-python -m pip install -e '.[dev]'
-python -m pytest
+python -m pip install -r requirements-lock.txt
+python -m pip install -e . --no-deps
+OPENBLAS_NUM_THREADS=1 python -m pytest
 ```
