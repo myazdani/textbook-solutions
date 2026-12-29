@@ -1,0 +1,25 @@
+name: Import textbook histories
+on: [push]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Merge both histories and verify the original trees
+        run: |
+          set -eu
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          import_project() {
+            git fetch --no-tags "https://github.com/myazdani/$1.git" main
+            test "$(git rev-parse FETCH_HEAD)" = "$2"
+            git subtree add --prefix="$1" "$2"
+            test "$(git rev-parse HEAD:$1)" = "$(git rev-parse "$2^{tree}")"
+          }
+          import_project information-theory-solutions 4fa707b956467d4cf68978e4c256f412b3d28d1d
+          import_project convex-optimization-solutions 454454fdd15ec09562bd1773ed971776fa366702
+          git push origin HEAD:main
