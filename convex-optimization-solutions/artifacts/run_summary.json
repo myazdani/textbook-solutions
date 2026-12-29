@@ -1,0 +1,136 @@
+{
+  "coverage": {
+    "audit_status": "complete",
+    "complete": true,
+    "implemented_ids": [
+      "4.3",
+      "5.29",
+      "5.33",
+      "5.34",
+      "9.10",
+      "9.30",
+      "9.31",
+      "9.32",
+      "10.14",
+      "10.15",
+      "10.16",
+      "11.1",
+      "11.21",
+      "11.22",
+      "11.23",
+      "11.24"
+    ],
+    "issues": [],
+    "missing_required": [],
+    "missing_selected": [],
+    "required_complete": true,
+    "required_count": 11,
+    "selected_complete": true,
+    "selected_count": 16,
+    "status_counts": {
+      "blocked": 0,
+      "implemented": 0,
+      "not_applicable": 0,
+      "pending": 55,
+      "verified": 16
+    }
+  },
+  "runs": [
+    {
+      "duration_seconds": 0.5855129920000763,
+      "id": "4.3",
+      "results": "artifacts/4.3/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 1.4329733360000318,
+      "id": "5.29",
+      "results": "artifacts/5.29/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.207256654000048,
+      "id": "5.33",
+      "results": "artifacts/5.33/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.22908957800063945,
+      "id": "5.34",
+      "results": "artifacts/5.34/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.3496693150000283,
+      "id": "9.10",
+      "results": "artifacts/9.10/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 24.46323169199968,
+      "id": "9.30",
+      "results": "artifacts/9.30/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 3.072990957000002,
+      "id": "9.31",
+      "results": "artifacts/9.31/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.722572737999144,
+      "id": "9.32",
+      "results": "artifacts/9.32/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.34548120199997356,
+      "id": "10.14",
+      "results": "artifacts/10.14/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.31530195899995306,
+      "id": "10.15",
+      "results": "artifacts/10.15/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.3515317929995945,
+      "id": "10.16",
+      "results": "artifacts/10.16/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.6074642530002166,
+      "id": "11.1",
+      "results": "artifacts/11.1/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.2268081930005792,
+      "id": "11.21",
+      "results": "artifacts/11.21/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.27223213799970836,
+      "id": "11.22",
+      "results": "artifacts/11.22/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.7690801970002212,
+      "id": "11.23",
+      "results": "artifacts/11.23/results.json",
+      "status": "success"
+    },
+    {
+      "duration_seconds": 0.48662465899997187,
+      "id": "11.24",
+      "results": "artifacts/11.24/results.json",
+      "status": "success"
+    }
+  ]
+}
