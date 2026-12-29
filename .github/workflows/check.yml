@@ -1,0 +1,36 @@
+name: Verify solutions and evidence
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  information-theory:
+    defaults:
+      run:
+        working-directory: information-theory-solutions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run standard-library tests
+        run: PYTHONPATH=src python -m unittest discover -s tests -v
+      - name: Validate coverage and bound reviews
+        run: python scripts/validate.py
+      - name: Check generated navigation
+        run: python scripts/build_index.py --check
+
+  convex-optimization:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: convex-optimization-solutions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install project and test dependencies
+        run: python -m pip install -e '.[dev]'
+      - name: Run tests
+        run: python -m pytest -q
